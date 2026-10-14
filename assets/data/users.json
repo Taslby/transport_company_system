@@ -1,0 +1,31 @@
+{
+  "users": [
+    {
+      "fullName": "Admin Manager",
+      "companyName": "Transport Company",
+      "email": "admin@transport.com",
+      "password": "tasnim",
+      "role": "admin",
+      "status": "approved",
+      "createdAt": "2026-05-12T00:00:00.000Z"
+    },
+    {
+      "fullName": "Driver Demo",
+      "companyName": "Transport Company",
+      "email": "driver@transport.com",
+      "password": "tasnim",
+      "role": "driver",
+      "status": "approved",
+      "createdAt": "2026-05-12T00:00:00.000Z"
+    },
+    {
+      "fullName": "Client Demo",
+      "companyName": "Transport Company",
+      "email": "client@transport.com",
+      "password": "tasnim",
+      "role": "customer",
+      "status": "approved",
+      "createdAt": "2026-05-12T00:00:00.000Z"
+    }
+  ]
+}
